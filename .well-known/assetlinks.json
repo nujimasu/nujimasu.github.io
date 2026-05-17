@@ -5,8 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.lifepepper.seisany",
       "sha256_cert_fingerprints": [
-        "REPLACE_WITH_UPLOAD_CERT_SHA256",
-        "REPLACE_WITH_PLAY_APP_SIGNING_SHA256"
+        "B5:80:E3:8B:02:59:87:A3:D0:34:45:2E:70:9D:8B:E3:1B:AE:24:5F:C0:86:69:39:F3:C6:5E:AA:EF:EB:80:83",
+        "EB:00:55:CF:0C:12:FF:3C:D5:1B:DB:F4:0E:28:EF:57:15:C4:09:23:B4:E7:5D:DA:C7:EC:C6:81:89:45:C0:1F"
       ]
     }
   }
